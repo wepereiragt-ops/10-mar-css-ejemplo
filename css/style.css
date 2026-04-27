@@ -1,0 +1,36 @@
+/* Selector tipo etiqueta */
+body{
+    background-color: aquamarine;
+    color: red;
+}
+header{
+    background-color: black;
+    border: yellow;
+}
+nav{
+    background-color: thistle;
+    color: blue;
+    border: 10px dashed;
+}
+h1{
+    text-align: center;
+}
+/* selector tipo clase en css se inicia con punto*/
+.fondo{
+    background-color: violet;
+    color:aliceblue
+}
+table, tr, td {
+    border-collapse: collapse;
+    border: 2px rgb(92, 5, 41) solid
+    
+}
+table{
+    width: 100%;
+}
+tr{
+    width: 33.3%
+}
+.tabla-cuatro-columnas td {
+    background-color: rgb(168, 152, 141);
+}
